@@ -1,0 +1,10 @@
+{
+  "version": 8,
+  "versionCode": 8,
+  "versionName": "1.5.2",
+  "minVersionCode": 1,
+  "forceUpdate": false,
+  "releaseDate": "2026-12-22",
+  "releaseNotes": "- 앱 종료 상태에서도 작동하는 Android 백그라운드 알림(WorkManager 15분 주기 · 상단 배너/소리/진동) 추가\n- Firebase Analytics 정식 연동 및 공개 원격 차단 목록(blocked_sources.json) 적용\n- 종목분석(펀딩비·김프·ETF·국내/미장/코인) 당겨서 새로고침 개선 및 라이트모드 입력란 테두리 통일",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.smartcalc.invest"
+}
